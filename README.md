@@ -1,8 +1,10 @@
-# NexusForest MCP
+# Forest Carbon MCP
 
 > Bridge the gap between AI models and climate data - 24 years of Global Forest Watch insights covering 165+ countries, accessible through natural conversation.
 
-NexusForest Model Context Protocol (MCP) server provides structured access to Global Forest Watch (GFW) deforestation and carbon emission data, enabling AI models to deliver quantified, source-attributed climate intelligence. Developed in partnership with Erasmus.AI to enhance ClimateGPT's capabilities with structured data access.
+*Formerly NexusForest MCP. Built with Erasmus.AI to power ClimateGPT.*
+
+Forest Carbon Model Context Protocol (MCP) server provides structured access to Global Forest Watch (GFW) deforestation and carbon emission data, enabling AI models to deliver quantified, source-attributed climate intelligence. Developed in partnership with Erasmus.AI to enhance ClimateGPT's capabilities with structured data access.
 ## Features
 
 - **Comprehensive Coverage**: 165+ countries, 24 years (2001-2024)
@@ -24,8 +26,8 @@ NexusForest Model Context Protocol (MCP) server provides structured access to Gl
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/danielberhane/nexusforest-mcp.git
-cd nexusforest-mcp
+git clone https://github.com/danielberhane/forest-carbon-mcp.git
+cd forest-carbon-mcp
 
 # 2. Add Excel file to data/raw/
 cp /path/to/global_05212025.xlsx data/raw/
@@ -42,7 +44,7 @@ cp /path/to/global_05212025.xlsx data/raw/
 cat > ~/Library/Application\ Support/Claude/claude_desktop_config.json << 'EOF'
 {
   "mcpServers": {
-    "nexusforest": {
+    "forest-carbon": {
       "command": "/Applications/Docker.app/Contents/Resources/bin/docker",
       "args": ["exec", "-i", "nexus-mcp-server", "python", "-m", "nexus.mcp.mcp_stdio_server"]
     }
@@ -61,7 +63,7 @@ EOF
 Restart your MCP client and ask:
 > "What tools do you have available?"
 
-You should see 12 nexusforest tools listed.
+You should see 12 forest-carbon tools listed.
 
 ## Example Queries
 
@@ -78,8 +80,8 @@ You should see 12 nexusforest tools listed.
 
 ```bash
 # Clone and setup
-git clone https://github.com/danielberhane/nexusforest-mcp.git
-cd nexusforest-mcp
+git clone https://github.com/danielberhane/forest-carbon-mcp.git
+cd forest-carbon-mcp
 cp /path/to/global_05212025.xlsx data/raw/
 
 # Build and run
@@ -100,8 +102,8 @@ Using PowerShell:
 
 ```powershell
 # Clone
-git clone https://github.com/danielberhane/nexusforest-mcp.git
-cd nexusforest-mcp
+git clone https://github.com/danielberhane/forest-carbon-mcp.git
+cd forest-carbon-mcp
 
 # Add data file
 copy C:\path\to\global_05212025.xlsx data\raw\
@@ -168,7 +170,7 @@ cp new_data_2026.xlsx data/raw/global_05212025.xlsx
 ## Project Structure
 
 ```
-nexusforest-mcp/
+forest-carbon-mcp/
 ├── src/nexus/
 │   ├── mcp/                 # MCP server implementation
 │   ├── data/                # ETL pipeline & database
@@ -215,7 +217,7 @@ Apache License 2.0 - See [LICENSE](LICENSE) for details.
 ## Support
 
 - [Documentation](docs/)
-- [Report Issues](https://github.com/danielberhane/nexusforest-mcp/issues)
+- [Report Issues](https://github.com/danielberhane/forest-carbon-mcp/issues)
 - Contact: [via GitHub](https://github.com/danielberhane)
 
 ---

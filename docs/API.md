@@ -1,8 +1,8 @@
-# NexusForest MCP - API Reference
+# Forest Carbon MCP - API Reference
 
 ## Overview
 
-NexusForest MCP provides 12 specialized tools for querying Global Forest Watch deforestation data through the Model Context Protocol.
+Forest Carbon MCP provides 12 specialized tools for querying Global Forest Watch deforestation data through the Model Context Protocol.
 
 ## Available Tools
 

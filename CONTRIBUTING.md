@@ -1,6 +1,6 @@
-# Contributing to NexusForest MCP
+# Contributing to Forest Carbon MCP
 
-Thank you for your interest in contributing to NexusForest MCP! This document provides guidelines for contributing to the project.
+Thank you for your interest in contributing to Forest Carbon MCP! This document provides guidelines for contributing to the project.
 
 ## Code of Conduct
 
@@ -23,8 +23,8 @@ By participating in this project, you agree to abide by our principles of respec
 
 1. **Fork the Repository**
    ```bash
-   git clone https://github.com/danielberhane/nexusforest-mcp.git
-   cd nexusforest-mcp
+   git clone https://github.com/danielberhane/forest-carbon-mcp.git
+   cd forest-carbon-mcp
    ```
 
 2. **Set Up Development Environment**

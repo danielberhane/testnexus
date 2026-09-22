@@ -1,12 +1,12 @@
-# NexusForest MCP - Architecture Documentation
+# Forest Carbon MCP - Architecture Documentation
 
 ## System Overview
 
-NexusForest MCP implements a Model Context Protocol (MCP) interface to provide structured access to Global Forest Watch deforestation data. Originally designed as a data bridge to enhance the capabilities of ClimateGPT based on grounded deforestation data, the system transforms raw Excel data into an optimized SQLite database and exposes it through 12 specialized tools accessible via any MCP-compatible client.
+Forest Carbon MCP implements a Model Context Protocol (MCP) interface to provide structured access to Global Forest Watch deforestation data. Originally designed as a data bridge to enhance the capabilities of ClimateGPT based on grounded deforestation data, the system transforms raw Excel data into an optimized SQLite database and exposes it through 12 specialized tools accessible via any MCP-compatible client.
 
 ## System Architecture Diagram
 
-![NexusForest MCP Architecture](MCP_architecture.png)
+![Forest Carbon MCP Architecture](MCP_architecture.png)
 
 ### Data Flow
 
